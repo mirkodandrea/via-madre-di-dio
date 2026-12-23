@@ -78,6 +78,7 @@ Salucci, *Madre di Dio, il quartiere che non c'è più* (De Ferrari, 2017); Sili
 | Superfici e cieli (`web/tex`) | Poly Haven, dal modello della skill | CC0 |
 | `stanze_diff`, `insegne_diff`, `carte_diff` | generate con Codex il 22-12-2026 | dichiarate nei crediti della pagina |
 | `dipinti_diff` (pala, due affreschi e medaglione dei Servi) | generati con Codex il 23-12-2026, composizioni inventate | dichiarate nei crediti della pagina |
+| `pietre_diff` (arenaria, mattone, terra, ciottolo) e marmo di `lapide_diff` | generati con Codex il 23-12-2026, lavorati da `strumenti/pietre.py` e `strumenti/lapide.py` | dichiarati nei crediti della pagina |
 | `panni_diff` (nove capi stesi) | generati con Codex il 23-12-2026, ritagliati da `strumenti/panni.py` | dichiarati nei crediti della pagina |
 | `sculture_diff` (fregi, mensola, Immacolata con angeli, lunetta, vasi, festoni, capitelli, raggiera) | generate con Codex il 23-12-2026 sul modello delle foto in pubblico dominio di casa Paganini, poi trasformate in rilievo da `strumenti/sculture.py` | dichiarate nei crediti della pagina |
 
