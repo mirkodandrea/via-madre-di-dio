@@ -47,6 +47,7 @@ Stato: **aperta** = consultata davvero; **solo trovata** = nota da ricerche o ci
 | [Primocanale, 1971](https://www.primocanale.it/archivio-news/230160-1971-gi-la-casa-di-paganini-che-sogn-invano-la-villa-di-fabrizio.html) | Notte del 13-14 settembre 1971, vincolo, proteste | aperta |
 | [S. Maria dei Servi, Wikipedia](https://it.wikipedia.org/wiki/Chiesa_di_Santa_Maria_dei_Servi_(Genova)); [Genova Città Segreta](https://genovacittasegreta.com/2017/02/05/cera-una-volta-s-maria-dei-servi/) | Fondazione, bombe, opere superstiti | aperte |
 | [AtlasFor: Madre di Dio](https://atlas.landscapefor.eu/category/luoghi-urbani/poi/15090-piazza-dante-via-madre-di-dio/15044-la-chiesa-della-madre-di-dio/), [ponte](https://atlas.landscapefor.eu/category/luoghi-speciali/poi/15473-ponte-di-carignano/), [tre strade](https://atlas.landscapefor.eu/category/luoghi-urbani/poi/15090-piazza-dante-via-madre-di-dio/15063-le-tre-strade/) | Date, posizione, trasformazioni | aperte |
+| [AtlasFor, piazza Dante e via Madre di Dio](https://atlas.landscapefor.eu/poi/15090-piazza-dante-via-madre-di-dio/): interno dei Servi dopo le bombe, cartolina del 1935, veduta dall'alto dalla Rivista del Comune (settembre 1943) | Facciata, campanile, navata, coro e altare di S. Maria dei Servi. P | non dichiarata: si consulta e si linka, non si ripubblica |
 | [Lavatoi dei Servi, Dear Miss Fletcher](https://dearmissfletcher.com/2014/02/04/i-lavatoi-dei-servi-e-la-citta-perduta/) | Barabino, aspetto, spostamento | aperta |
 | [Via Madre di Dio, Dear Miss Fletcher](http://dearmissfletcher.com/2012/09/02/via-madre-di-dio-camminando-nel-nostro-passato/) | Botteghe da un annuario del 1926 | aperta |
 | [A Compagna 2017/1](https://www.acompagna.org/rivista/2017/1/p24.pdf) e [2016/2](https://www.acompagna.org/rivista/2016/2/p15.pdf) | Nomi dei vicoli; S. Giacomo della Marina | aperte |
@@ -76,7 +77,8 @@ Salucci, *Madre di Dio, il quartiere che non c'è più* (De Ferrari, 2017); Sili
 | `web/tex/ponte_diff.webp`, colore della pietra del ponte | ricavata da [Ponte di Carignano Genova 01](https://commons.wikimedia.org/wiki/File:Ponte_di_Carignano_Genova_01.jpg), foto di Alessio Sbarbaro | CC BY-SA 3.0, come l'immagine derivata |
 | Superfici e cieli (`web/tex`) | Poly Haven, dal modello della skill | CC0 |
 | `stanze_diff`, `insegne_diff`, `carte_diff` | generate con Codex il 22-12-2026 | dichiarate nei crediti della pagina |
-| `sculture_diff` (Immacolata con angeli, lunetta, vasi, festoni, capitelli, raggiera) | generate con Codex il 23-12-2026 sul modello delle foto in pubblico dominio di casa Paganini, poi trasformate in rilievo da `strumenti/sculture.py` | dichiarate nei crediti della pagina |
+| `dipinti_diff` (pala, due affreschi e medaglione dei Servi) | generati con Codex il 23-12-2026, composizioni inventate | dichiarate nei crediti della pagina |
+| `sculture_diff` (fregi, mensola, Immacolata con angeli, lunetta, vasi, festoni, capitelli, raggiera) | generate con Codex il 23-12-2026 sul modello delle foto in pubblico dominio di casa Paganini, poi trasformate in rilievo da `strumenti/sculture.py` | dichiarate nei crediti della pagina |
 
 Le foto aeree del Comune sono servite solo per ricalcare i tetti: nel sito non compaiono.
 
