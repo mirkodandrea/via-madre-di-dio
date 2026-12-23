@@ -14,4 +14,5 @@ export const coda={R:null,file:[],attiva:false}; const respiro=()=>new Promise(r
 export async function manda(t){ coda.file.push(t); if(coda.attiva) return; coda.attiva=true; while(coda.file.length){ const q=coda.file[0]; try{ coda.R.initTexture(q); const i=q.image; if(i&&i.nodeName==='IMG'){ q.image={width:i.naturalWidth,height:i.naturalHeight}; i.src=''; } else if(q.isDataArrayTexture) q.image={data:null,width:i.width,height:i.height,depth:i.depth}; }catch(e){ console.error(e); } await respiro(); coda.file.shift(); } coda.attiva=false; }
 // dopo l'invio alla scheda video le copie dei vertici non servono piu', tranne posizioni e indici di cio' che si puo' urtare
 const libera=function(){ this.array=null; };
-export function alleggerisci(g,urta){ if(!g.boundingSphere) g.computeBoundingSphere(); for(const k in g.attributes){ if(urta&&k==='position') continue; const a=g.attributes[k]; (a.data||a).onUpload(libera); } if(!urta&&g.index) g.index.onUpload(libera); }
+// tieni = buffer che servono alle collisioni: il caricatore puo' condividerli fra oggetti diversi
+export function alleggerisci(g,tieni){ if(!g.boundingSphere) g.computeBoundingSphere(); for(const a of [...Object.values(g.attributes),g.index]) if(a&&!tieni.has(a.data||a)) (a.data||a).onUpload(libera); }
