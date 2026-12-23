@@ -1,0 +1,5 @@
+// Barche: quelle in acqua dondolano, quelle in secca stanno inclinate sulla sabbia. Posizioni in scena.json
+import * as THREE from 'three';
+export function creaBarche(S,parti,L,suolo){ const o=new THREE.Object3D(), m=new THREE.Matrix4(), im=[];
+  for(const p of parti){ const D=L.filter(b=>b.tipo===p.userData.nome.split('|')[0]); if(!D.length) continue; p.updateWorldMatrix(true,false); const x=new THREE.InstancedMesh(p.geometry,p.material,D.length); x.userData={L:D,base:p.matrixWorld.clone()}; x.frustumCulled=false; x.castShadow=x.receiveShadow=true; S.add(x); im.push(x); }
+  return t=>{ for(const x of im){ x.userData.L.forEach((b,i)=>{ const f=b.x*1.7+b.z, a=b.tipo.includes('gozzo')?1.5:1, s=b.secca; o.position.set(b.x,s?suolo(b.x,b.z)+.42:.07*Math.sin(t*1.15+f)*a,b.z); o.rotation.set(s?.17*(i%2?1:-1):.045*a*Math.sin(t*.95+f*2.),b.r+(s?0:.05*Math.sin(t*.17+f)),s?0:.022*a*Math.sin(t*.8+f),'YXZ'); o.updateMatrix(); x.setMatrixAt(i,m.multiplyMatrices(o.matrix,x.userData.base)); }); x.instanceMatrix.needsUpdate=true; } }; }

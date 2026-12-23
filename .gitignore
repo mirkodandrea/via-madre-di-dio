@@ -1,0 +1,9 @@
+# nel repository vanno solo il sito, le fonti e la pubblicazione
+/*
+!/.github/
+!/.gitignore
+!/README.md
+!/FONTI.md
+!/web/
+web/film/fotogrammi/
+.DS_Store
