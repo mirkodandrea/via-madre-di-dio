@@ -75,7 +75,8 @@ Salucci, *Madre di Dio, il quartiere che non c'è più* (De Ferrari, 2017); Sili
 | `web/foto/noack.jpg` | Studio Noack, Leida PK-F-75.36, Wikimedia Commons | CC BY 4.0 |
 | `web/foto/ponte-oggi.jpg` | Superchilum, Wikimedia Commons, ridotta | CC BY-SA 4.0 |
 | `web/tex/ponte_diff.webp`, colore della pietra del ponte | ricavata da [Ponte di Carignano Genova 01](https://commons.wikimedia.org/wiki/File:Ponte_di_Carignano_Genova_01.jpg), foto di Alessio Sbarbaro | CC BY-SA 3.0, come l'immagine derivata |
-| Superfici e cieli (`web/tex`) | Poly Haven, dal modello della skill | CC0 |
+| Cieli (`web/tex/*.hdr`) | Poly Haven, dal modello della skill | CC0 |
+| Superfici (`web/tex/*_diff`, `_nor`, `_arm`) | generate con Codex il 23-12-2026 (colore, altezza, ruvidita'), lavorate da `strumenti/pbr.py` | dichiarate nei crediti della pagina |
 | `stanze_diff`, `insegne_diff`, `carte_diff` | generate con Codex il 22-12-2026 | dichiarate nei crediti della pagina |
 | `dipinti_diff` (pala, due affreschi e medaglione dei Servi) | generati con Codex il 23-12-2026, composizioni inventate | dichiarate nei crediti della pagina |
 | `pietre_diff` (arenaria, mattone, terra, ciottolo) e marmo di `lapide_diff` | generati con Codex il 23-12-2026, lavorati da `strumenti/pietre.py` e `strumenti/lapide.py` | dichiarati nei crediti della pagina |
